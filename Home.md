@@ -29,7 +29,13 @@ Question 1 Images:
 5. This image show the scores and data generated after it finished. 
 ![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/8.JPG)
 
+[The images below are for question 3]
 
+6. The required packages and libraries are loaded. A generate_set function is created which accepts 5 variables. In the function a fixed number of word are assigned, the text is encode, padded, and tokenized. Then the in_text is returned. After the function is created the spam dataset is read using pandas and drop any unnecessary columns in the data frame. Then the entire dataset is tokenized and generated a vocabulary size of 14350. 
+![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/9.JPG)
+
+7. Next the sequence list is created and data split where there is a new line and the line encoded. The total sequence length is 93582. Then the y values are converted to categorical Finally the model is created with LSTM layer (50) and compiled using loss 'categorical_crossentropy', optimizer 'adam' and metrics 'accuracy. The model is fit using 500 epochs. 
+![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/10.JPG)
 
 
 
