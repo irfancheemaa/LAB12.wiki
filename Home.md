@@ -21,6 +21,15 @@ Question 1 Images:
 3. Label encoder was used to encode the y target values, and then train_test_split function was used with test size of 0.33 and random state set to 42. The model was fit with only 1 epoch with batch size of 32. Then the saved 'model.h5' was loaded and a random tweet was passed to the predict function to find out the sentiment.
 ![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/3.JPG)
 
+[The following images are for question 2.
+
+4. The following image is for the GridSearchCV model that created to generate the best_score and best_params. The entire code images are not shown because it is very similar to question one, the only difference is adding the GridSearchCV model. To see the full code please see sourcecode folder. 
+![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/7.JPG)
+
+5. This image show the scores and data generated after it finished. 
+![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/8.JPG)
+
+
 
 
 
