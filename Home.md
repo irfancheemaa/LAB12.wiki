@@ -44,6 +44,7 @@ Question 1 Images:
 
 d. Video link 
 
+-----------https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1bb5cf0c-a87f-4140-886c-ad13003a029c
 e. Conclusion 
 
 --- i. What you have learned from the ICP
