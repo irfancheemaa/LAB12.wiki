@@ -37,6 +37,9 @@ Question 1 Images:
 7. Next the sequence list is created and data split where there is a new line and the line encoded. The total sequence length is 93582. Then the y values are converted to categorical Finally the model is created with LSTM layer (50) and compiled using loss 'categorical_crossentropy', optimizer 'adam' and metrics 'accuracy. The model is fit using 500 epochs. 
 ![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/10.JPG)
 
+8. Results for the model 
+![](https://github.com/irfancheemaa/LAB12/blob/main/screenshots/11.JPG)
+
 
 
 d. Video link 
